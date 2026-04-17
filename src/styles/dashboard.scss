@@ -1,0 +1,94 @@
+.measurement-form-box {
+  width: 100%;
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.measurement-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 210px;
+  gap: 1rem;
+  align-items: center;
+}
+
+.single-select-row {
+  grid-template-columns: 210px;
+  justify-content: start;
+}
+
+.measurement-input,
+.measurement-select {
+  width: 100%;
+  height: 56px;
+  padding: 0 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.measurement-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.measurement-select {
+  cursor: pointer;
+}
+
+.measurement-select option {
+  color: #111827;
+  background: #ffffff;
+}
+
+.measurement-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.measurement-calculate-btn {
+  min-width: 180px;
+  height: 54px;
+  padding: 0 1.5rem;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(90deg, #4f8cff 0%, #8b5cf6 100%);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.measurement-calculate-btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.96;
+}
+
+.measurement-calculate-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .measurement-form-box {
+    max-width: 100%;
+  }
+
+  .measurement-row {
+    grid-template-columns: 1fr;
+  }
+
+  .single-select-row {
+    grid-template-columns: 1fr;
+  }
+
+  .measurement-calculate-btn {
+    width: 100%;
+  }
+}
